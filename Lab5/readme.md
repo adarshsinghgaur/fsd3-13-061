@@ -16,4 +16,12 @@ in react style can be added into html by class name because class is a pre-defin
 1. start with capital letter 
 2. it must return html
 3. must be closed at the calling time
-4. 
+
+
+## React Component
+>-any web app page build by different components
+>- it is special type of js function that will return that must return single/parent lhtml contents
+>- it may call user defined html tags
+>- it must be called inside angle <>
+>- must be closed</>
+>- the first char must be capital letter
